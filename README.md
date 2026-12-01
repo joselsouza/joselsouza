@@ -20,11 +20,11 @@ Na **CMX Tecnologia**, trabalhei com:
 
 ```
 Backend:         Java 17 • Spring Boot • Spring Security • JPA • Flyway • APIs REST
-Frontend:        React 19 • JavaScript • Vite • HTML5 • CSS3
+Frontend:        React 19 • TypeScript • JavaScript • Vite • PWA • HTML5 • CSS3
 Banco de Dados:  PostgreSQL • Supabase
 IA:              Python • Gemini API • Claude • LangChain • FAISS • RAG • Embeddings • Agentes
 Automação:       n8n • Integração com APIs
-Ferramentas:     Git • GitHub • Vercel • Cloudflare Pages
+Ferramentas:     Git • GitHub • Vercel • Cloudflare Pages • Cloudflare Workers
 ```
 
 <p align="left">
@@ -33,6 +33,7 @@ Ferramentas:     Git • GitHub • Vercel • Cloudflare Pages
   <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -60,6 +61,9 @@ Apoio no desenvolvimento de automações com n8n e de agentes de IA.
 
 - 🥋 **[AngraFight](https://angrafight.pages.dev)** — Sistema de gestão de ponta a ponta para uma academia de Jiu-Jitsu: alunos, planos, mensalidades com **cobrança automática via Asaas**, controle de inadimplência e graduação por frequência. A presença é registrada por **reconhecimento facial no navegador** (Web Worker): as fotos não saem do aparelho, só os vetores vão ao servidor. Portal do aluno com notificações push. · [Código](https://github.com/joselsouza/gestao-academia)  
   `Java 17 • Spring Boot • Spring Security • PostgreSQL • Flyway • React 19 • Vite • face-api.js`
+
+- ✏️ **[Caderno Virtual](https://meucaderno.joseluisneto.com.br)** — Caderno digital para iPad com Apple Pencil, instalável como **PWA**: cadernos com folha lisa ou quadriculada, caneta com **sensibilidade à pressão**, marca-texto, caixas de texto, seleção por laço, pastas e **PDFs anotáveis** (dá para importar um PDF como caderno). Funciona **offline-first**: tudo é salvo primeiro no aparelho (IndexedDB) e sincronizado com o Supabase ao entrar com a conta Google, com segurança por RLS.  
+  `React 19 • TypeScript • Vite • Zustand • Canvas 2D • pdf.js • IndexedDB (Dexie) • Supabase • Cloudflare Workers • Vitest`
 
 - 📰 **[Landing page da Jéssica Souza](https://jessicajornalista.com.br)** — Portfólio freelance para uma jornalista com passagens por O Globo, Extra, Canal Futura e BandNews FM: apresentação, currículo, galeria de matérias por veículo e contato por WhatsApp e e-mail. Todo o conteúdo fica em um único arquivo de dados, para atualizar textos sem mexer no layout.  
   `React 19 • Vite • CSS • Responsivo`
